@@ -1,0 +1,37 @@
+Welcome to the mw-extensions-REL1_39 wiki!
+
+== Purpose ==
+To update the current MediaWiki extensions that are considered "Active" to MediaWiki REL1_39 standards.
+* 1,572 extensions
+** Host code in the wiki -- 118 extensions
+** Extension in BitBucket -- 0 extensions
+** Extensions in GitHub -- 498 extensions
+** Extensions in GitLab -- 25 Extensions
+** Extensions in SourceForge -- 13 Extensions
+** Extensions in Wikimedia -- 845 Extensions
+** Extensions in Google Version Control -- 7 Extensions
+
+The goal is to fix extensions that became broken and/or not following current MediaWiki standards.  Fixing individual bugs in individual extensions (beyond this scope) is out of the scope of this project.
+
+== List of major items to correct ==
+* Convert ManifestVersion: 1 to ManifestVersion2 -- Use updateExtensionJsonSchema.php
+* Convert to extension.json file -- Use convertExtensionToRegistration.php
+* Validate that extension.json file -- validateRegistrationFile.php
+* Properly document the following "extension items"
+** Extension parser tags <>
+** Extension parser functions {}
+** Extension hooks hooks
+** Extension magic words
+** Extension API
+** Extension content models
+** Extension authentication
+* Properly document MediaWiki API hooks to show one proper example for every hook.
+* Fix deprecated code.
+
+== Fixing extension bugs ==
+The scope of this project does not include fixing software bugs that are specific to a function (not related to changes in MediaWiki core).
+
+== Merging multiple small extensions into one larger extension ==
+Extensions that are closely related should be merged into one larger extension that is easier to maintain.  But that is a long-term goal that would have a lot of factors with it.  First, does a current "Extension Package" already take care of this.  Second, is another extension developer taking care of this.
+
+
