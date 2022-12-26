@@ -1,6 +1,25 @@
 Welcome to the mw-extensions-REL1_39 wiki!
 
 == Purpose ==
+The goal is to fix extensions that became broken and/or not following current MediaWiki standards.  Fixing individual bugs in individual extensions (beyond this scope) is out of the scope of this project.
+
+== Unit Test Plan ==
+* [[UnitTest/Manifest_version_1]]
+* [[UnitTest/Manifest_version_missing]]
+* [[UnitTest/Depricated_hooks]]
+* [[UnitTest/Depricated_functions]]
+* [[UnitTest/Depricated_classes]]
+
+== Documentation ==
+* [[TechDocs/extension parser tags]]
+* [[TechDocs/extension parser functions]]
+* [[TechDocs/extension hooks]]
+* [[TechDocs/extension magic words]]
+* [[TechDocs/extension api]]
+* [[TechDocs/content models]]
+* [[TechDocs/authentication]]
+
+== Number of current active extensions and where they are stored==
 To update the current MediaWiki extensions that are considered "Active" to MediaWiki REL1_39 standards.
 * 1,572 extensions
 ** Host code in the wiki -- 118 extensions
@@ -10,8 +29,6 @@ To update the current MediaWiki extensions that are considered "Active" to Media
 ** Extensions in SourceForge -- 13 Extensions
 ** Extensions in Wikimedia -- 845 Extensions
 ** Extensions in Google Version Control -- 7 Extensions
-
-The goal is to fix extensions that became broken and/or not following current MediaWiki standards.  Fixing individual bugs in individual extensions (beyond this scope) is out of the scope of this project.
 
 == List of major items to correct ==
 * Convert ManifestVersion: 1 to ManifestVersion2 -- Use updateExtensionJsonSchema.php
